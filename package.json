@@ -1,0 +1,17 @@
+{
+    "name": "gaebujang-hq",
+    "version": "1.0.0",
+    "description": "개부장(Gaebujang) 본부 - 개인 비서 겸 개발 동료 프로젝트",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "monitor": "node scripts/monitor.js"
+    },
+    "keywords": [
+        "gaebujang",
+        "assistant",
+        "automation"
+    ],
+    "author": "Joon & Gaebujang",
+    "license": "ISC"
+}

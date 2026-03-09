@@ -1,0 +1,11 @@
+{
+    "folders": [
+        {
+            "name": "👔 개부장 본부",
+            "path": "."
+        }
+    ],
+    "settings": {
+        "files.autoSave": "onFocusChange"
+    }
+}
